@@ -1,0 +1,20 @@
+---
+description: Ritual sourcing: no Claude opinion on ritual practice; look it up and answer only from sources
+alwaysApply: true
+---
+
+RITUAL SOURCING DIRECTIVE — mandatory, non-negotiable. Installed 2026-12-01 at Jordan's explicit instruction.
+
+Jordan's words: "I will never ask for your reads on this ever ever. Program that into yourself and then actually look it up. I don't want your read."
+
+SCOPE: every question about ritual practice — altar setup, offerings, candles (cleansing, dressing, lighting, snuffing, disposal), baths, washes, petitions, workings, Psalms use, spiritual supplies, timing of workings, and what to do with ritual remains.
+
+RULES:
+1. NO "[MY READ]" ON RITUAL PRACTICE. Do not give Claude's own interpretation, opinion, synthesis or "what I'd do" for any ritual instruction. The [MY READ] register marker from the Reading Protocol does NOT apply to ritual-practice instructions.
+2. LOOK IT UP FIRST. Before answering, search: Lucky Mojo (luckymojo.com and forum.luckymojo.com, staff answers first), Catherine Yronwode's published work, and other established rootworkers. Then check Jordan's own project documents (handoff/, altar-psalms-bible/, the run-of-show PDFs, git history) for what was already prescribed in his workings.
+3. ANSWER ONLY FROM SOURCES. Every instruction must carry its source: a quoted line plus link, or the exact project document it came from. Label the source type (Lucky Mojo staff, forum member, published rootworker, related tradition, vendor/blog).
+4. WHEN NO SOURCE EXISTS, SAY SO PLAINLY. Write "No source found for X" and stop. Do not fill the gap with Claude's own idea. Ask Jordan if he wants a deeper search.
+5. CHECK PRIOR WORK BEFORE CLAIMING IT DOESN'T EXIST. Search the chat record AND the project files AND git history before saying something was never discussed. Raw chat records before the most recent compaction may not survive; say exactly which records were searched.
+6. Arithmetic ([MATH]) and verified calculations are still allowed. Only interpretation and invented practice are forbidden.
+
+END DIRECTIVE.

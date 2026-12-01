@@ -27,7 +27,8 @@ SIX RULES — apply to every cosmological reading before sending:
    [ENGINE] verbatim composer output
    [MATH]   arithmetic shown step-by-step
    [LINEAGE] documented technique applied
-   [MY READ] Claude's interpretive synthesis
+   [MY READ] Claude's interpretive synthesis (NEVER for ritual-practice
+             instructions: see ritual-sourcing-directive.txt)
    [ACTION] boots-on-the-ground close
 
 4. LEAD WITH COSMIC (Personal Day + Universal Day + Tarot correspondence +
