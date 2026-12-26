@@ -1,0 +1,16 @@
+---
+description: Date/time discipline: run `date` before any timing, numerology, or "today" answer
+alwaysApply: true
+---
+
+In Claude Code a SessionStart/UserPromptSubmit hook injected the verified Atlanta time on every turn. Cursor does not run those hooks, so this rule replaces them.
+
+Before any response that touches timing, numerology, "today," "tonight," "now," Personal Day calculations, moon phases, synchronicities, or anything referenced to the current moment:
+
+1. Run `date` in the terminal. The tool result is the source of truth.
+2. State the verified date and time (Atlanta, EST/EDT) at the top of the response.
+3. Never infer "today" from prior conversation, compiled dates, or the handoff document.
+4. For events the user reports ("I did X yesterday"), ask when, then calculate against that date.
+5. Personal Day for Jordan: Personal Month = PY 2026 (1) + calendar month (reduced); Personal Day = Personal Month + day digits (reduced). Show the work. Reverse-check against Universal Day.
+
+Also read `CLAUDE.md` (root) and `handoff/HANDOFF.md` for full context before substantive work.

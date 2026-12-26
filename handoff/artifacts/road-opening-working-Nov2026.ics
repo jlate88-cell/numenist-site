@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Numen//Working Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:numen-blockbuster-20261107@numenist
+DTSTAMP:20261021T202346Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Blockbuster / Clearing Working (optional - two-part only)
+DESCRIPTION:Do this ONLY if running the two-part sequence (clear\, then op
+ en). Saturn's day = banishing/removal. Moon waning toward dark (new moon N
+ ov 9). Universal Day 19 = The Sun. Personal Day 1 = The Magician. Purpose:
+  smash the named block before opening the road. Exact planetary hour still
+  to be calculated (needs Atlanta sunrise for Nov 7). Materia + petition TB
+ D.
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Blockbuster working tomorrow (if two-part)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:numen-roadopener-20261109@numenist
+DTSTAMP:20261021T202346Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Road-Opening Working - NEW MOON
+DESCRIPTION:THE anchor date. New Moon ~2:02 AM EST Nov 9. New moon = openin
+ g a fresh path (road-opener timing). Universal Day 21 = The World. Persona
+ l Day 12/3 (release-then-create). Personal Year 2026 = 1 (founding/opening
+  year - won't recur for 9 years). Purpose: open the cleared road. Can be d
+ one solo (fold the clearing in) or as the second half after Nov 7. Exact p
+ lanetary hour (Jupiter/Sun) still to be calculated - needs Atlanta sunrise
+  for Nov 9. Materia + petition TBD.
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Road-opening working tomorrow - New Moon
+END:VALARM
+END:VEVENT
+END:VCALENDAR
